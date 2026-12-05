@@ -1,0 +1,12 @@
+[Build]
+# Other options
+Arch=amd64
+ImageTag=localhost/locally
+Network=host
+PodmanArgs=--squash
+Pull=newer
+SetWorkingDirectory=/home/dev1/Projects/locally
+
+[Service]
+Nice=0
+
