@@ -8,5 +8,8 @@ Pull=newer
 SetWorkingDirectory=/home/dev1/Projects/locally
 
 [Service]
+ExecStartPost=/usr/bin/bootc switch --quiet --transport=containers-storage localhost/locally:latest
+ExecStartPost=/usr/bin/bootc update --quiet
+ExecStartPost=/usr/bin/podman image prune --force --filter=label=containers.bootc=1
 Nice=0
 
